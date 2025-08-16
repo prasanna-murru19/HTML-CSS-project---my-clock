@@ -1,0 +1,72 @@
+/* styles.css */
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background: #f000ff;
+    margin: 0;
+}
+
+.clock {
+    width: 300px;
+    height: 300px;
+    border: 20px solid black;
+    border-radius: 50%;
+    position: relative;
+    padding: 20px;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.2);
+    background: white;
+}
+
+.clock-face {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    transform: translateY(-2px); /* Fix for the hands positioning */
+}
+
+.hand {
+    width: 45%;
+    background: black;
+    position: absolute;
+    top: 50%;
+    transform-origin: 100%;
+    transform: rotate(90deg);
+    transition: all 0.05s;
+    transition-timing-function: cubic-bezier(0.1, 2.7, 0.58, 1);
+}
+
+.hour-hand {
+    height: 6px;
+    background: darkred;
+}
+
+.minute-hand {
+    height: 4px;
+    background: brown;
+}
+
+.second-hand {
+    height: 2px;
+    background: red;
+}
+
+.number {
+    position: absolute;
+    font-size: 24px;
+    transform: translate(-50%, -50%);
+}
+
+.number1  { top: 10%; left: 75%; }
+.number2  { top: 28%; left: 95%; }
+.number3  { top: 50%; left: 100%; }
+.number4  { top: 75%; left: 96%; }
+.number5  { top: 95%; left: 78%; }
+.number6  { top: 100%; left: 50%; }
+.number7  { top: 93%; left: 26%; }
+.number8  { top: 75%; left: 8%; }
+.number9  { top: 53%; left: 1%; }
+.number10 { top: 30%; left: 3%; }
+.number11 { top: 12%; left: 18%; }
+.number12 { top: 1%; left: 45%; }
